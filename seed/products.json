@@ -1,0 +1,266 @@
+[
+  {
+    "sku": "KO-SG-001",
+    "name": "Oversized Purple Gradient Square Sunglasses",
+    "category": "sunglasses",
+    "brand": "Local frames",
+    "frameType": "Oversized Square",
+    "designModel": "KO-SUN-SQ01",
+    "description": "Bold glossy black square frame with soft purple-to-clear gradient lenses and a subtle gold bridge accent. Built for everyday sun comfort, outdoor outings, and confident street styling. Visit Khatter Optical in Kapurthala for in-store fitting.",
+    "basePricePaise": 149900,
+    "discountPaise": 20000,
+    "discountLabel": "Intro Offer",
+    "featured": true,
+    "isNewDesign": true,
+    "images": ["seed/images/ko-sg-001.jpg"],
+    "variants": [
+      { "sku": "KO-SG-001-BLK-L", "color": "Black / Purple Tint", "size": "56-18-142", "stockQty": 4 },
+      { "sku": "KO-SG-001-PLM-L", "color": "Espresso / Plum", "size": "56-18-142", "stockQty": 2 }
+    ]
+  },
+  {
+    "sku": "KO-SG-002",
+    "name": "Flat-Top Shield Violet-Tint Sunglasses",
+    "category": "sunglasses",
+    "brand": "Local frames",
+    "frameType": "Flat-Top Shield",
+    "designModel": "KO-SUN-SH02",
+    "description": "Statement flat-top geometric sunglasses featuring a chunky matte black frame and smooth violet gradient lenses. Wide coverage reduces harsh glare during sunny afternoons.",
+    "basePricePaise": 129900,
+    "discountPaise": 0,
+    "featured": true,
+    "isNewDesign": true,
+    "images": ["seed/images/ko-sg-002-1.jpg", "seed/images/ko-sg-002-2.jpg"],
+    "variants": [
+      { "sku": "KO-SG-002-MBK-L", "color": "Matte Black / Violet", "size": "58-16-140", "stockQty": 3 }
+    ]
+  },
+  {
+    "sku": "KO-SG-003",
+    "name": "Amber Pilot Metal Sunglasses",
+    "category": "sunglasses",
+    "brand": "Local frames",
+    "frameType": "Metal Pilot",
+    "designModel": "KO-SUN-PL03",
+    "description": "Lightweight gold metal pilot frame paired with warm amber-honey gradient lenses for crisp contrast during morning and evening drives. Adjustable nose pads ensure a secure, comfortable fit.",
+    "basePricePaise": 139900,
+    "discountPaise": 15000,
+    "discountLabel": "Value Pick",
+    "featured": true,
+    "isNewDesign": true,
+    "images": ["seed/images/ko-sg-003.jpg"],
+    "variants": [
+      { "sku": "KO-SG-003-GLD-M", "color": "Gold / Amber", "size": "57-15-140", "stockQty": 5 }
+    ]
+  },
+  {
+    "sku": "KO-SG-004",
+    "name": "Rounded Oversized Plum Gradient Sunglasses",
+    "category": "sunglasses",
+    "brand": "Local frames",
+    "frameType": "Rounded Oversized",
+    "designModel": "KO-SUN-RD04",
+    "description": "Softly curved oversized dark frame with smooth plum-to-clear gradient tint. Balanced lightweight arms offer all-day comfort for shopping, college, and travel.",
+    "basePricePaise": 119900,
+    "discountPaise": 0,
+    "featured": false,
+    "isNewDesign": true,
+    "images": ["seed/images/ko-sg-004.jpg"],
+    "variants": [
+      { "sku": "KO-SG-004-ESP-M", "color": "Dark Espresso / Plum", "size": "55-18-140", "stockQty": 4 }
+    ]
+  },
+  {
+    "sku": "KO-SG-005",
+    "name": "Gold Double-Bridge Navigator Sunglasses",
+    "category": "sunglasses",
+    "brand": "Local frames",
+    "frameType": "Double-Bridge Navigator",
+    "designModel": "KO-SUN-NV05",
+    "description": "Refined thin gold metal navigator silhouette with double bridge bar and violet-smoke gradient lenses. Easy to pair with formal, ethnic, or casual wardrobes.",
+    "basePricePaise": 169900,
+    "discountPaise": 20000,
+    "discountLabel": "Best Seller",
+    "featured": true,
+    "isNewDesign": true,
+    "images": ["seed/images/ko-sg-005.jpg"],
+    "variants": [
+      { "sku": "KO-SG-005-GLD-L", "color": "Gold / Violet Smoke", "size": "58-16-142", "stockQty": 3 }
+    ]
+  },
+  {
+    "sku": "KO-SG-006",
+    "name": "Classic Smoke Pilot Aviator Sunglasses",
+    "category": "sunglasses",
+    "brand": "Local frames",
+    "frameType": "Pilot Aviator",
+    "designModel": "KO-SUN-AV06",
+    "description": "Timeless gunmetal-silver teardrop aviator with cool grey-smoke gradient lenses and slender wire temples. Universal medium fit suitable for most face shapes.",
+    "basePricePaise": 109900,
+    "discountPaise": 0,
+    "featured": false,
+    "isNewDesign": false,
+    "images": ["seed/images/ko-sg-006.jpg"],
+    "variants": [
+      { "sku": "KO-SG-006-SLV-M", "color": "Silver / Smoke Grey", "size": "58-14-140", "stockQty": 6 }
+    ]
+  },
+  {
+    "sku": "KO-SG-007",
+    "name": "Cobalt Blue Mirrored Aviator Sunglasses",
+    "category": "sunglasses",
+    "brand": "Local frames",
+    "frameType": "Mirrored Aviator",
+    "designModel": "KO-SUN-BL07",
+    "description": "Standout gunmetal pilot frame fitted with vibrant cobalt-blue mirrored lenses. Cuts intense midday brightness while adding an athletic modern finish.",
+    "basePricePaise": 134900,
+    "discountPaise": 15000,
+    "discountLabel": "Popular",
+    "featured": true,
+    "isNewDesign": true,
+    "images": ["seed/images/ko-sg-007.jpg"],
+    "variants": [
+      { "sku": "KO-SG-007-BLU-M", "color": "Gunmetal / Cobalt Blue", "size": "58-14-140", "stockQty": 4 }
+    ]
+  },
+  {
+    "sku": "KO-SG-008",
+    "name": "Jet-Black Classic Wayfarer Sunglasses",
+    "category": "sunglasses",
+    "brand": "Local frames",
+    "frameType": "Wayfarer",
+    "designModel": "KO-SUN-WF08",
+    "description": "Dependable everyday glossy black rectangular wayfarer frame with dark charcoal-green lenses. Sturdy hinges and balanced weight make it a go-to daily pair.",
+    "basePricePaise": 89900,
+    "discountPaise": 0,
+    "featured": true,
+    "isNewDesign": false,
+    "images": ["seed/images/ko-sg-008.jpg"],
+    "variants": [
+      { "sku": "KO-SG-008-BLK-M", "color": "Jet Black / Dark Green", "size": "54-18-140", "stockQty": 7 }
+    ]
+  },
+  {
+    "sku": "KO-SG-009",
+    "name": "Tortoise Cat-Eye Brown Gradient Sunglasses",
+    "category": "sunglasses",
+    "brand": "Local frames",
+    "frameType": "Cat-Eye",
+    "designModel": "KO-SUN-CE09",
+    "description": "Flattering lifted cat-eye sunglasses in warm matte brown tortoise finish with soft amber-brown gradient lenses. Designed for effortless comfort and timeless charm.",
+    "basePricePaise": 99900,
+    "discountPaise": 10000,
+    "discountLabel": "Save ₹100",
+    "featured": false,
+    "isNewDesign": true,
+    "images": ["seed/images/ko-sg-009.jpg"],
+    "variants": [
+      { "sku": "KO-SG-009-TRT-M", "color": "Brown Tortoise", "size": "54-17-140", "stockQty": 5 }
+    ]
+  },
+  {
+    "sku": "KO-SG-010",
+    "name": "Gold Geometric Sky-Blue Tint Sunglasses",
+    "category": "sunglasses",
+    "brand": "Local frames",
+    "frameType": "Geometric Wire",
+    "designModel": "KO-SUN-GM10",
+    "description": "Ultra-lightweight gold geometric metal frame paired with calm sky-blue gradient lenses. Crisp faceted edges give a clean, fashion-forward optical look.",
+    "basePricePaise": 159900,
+    "discountPaise": 0,
+    "featured": false,
+    "isNewDesign": true,
+    "images": ["seed/images/ko-sg-010-1.jpg", "seed/images/ko-sg-010-2.jpg"],
+    "variants": [
+      { "sku": "KO-SG-010-GLD-M", "color": "Gold / Sky Blue", "size": "53-19-142", "stockQty": 3 }
+    ]
+  },
+  {
+    "sku": "KO-SG-011",
+    "name": "Crisp White Retro Square Sunglasses",
+    "category": "sunglasses",
+    "brand": "Local frames",
+    "frameType": "Retro Square",
+    "designModel": "KO-SUN-WH11",
+    "description": "High-contrast glossy white chunky square frame with deep charcoal-black lenses. Lightweight acetate construction built for bright sunny days and weekend trips.",
+    "basePricePaise": 79900,
+    "discountPaise": 0,
+    "featured": false,
+    "isNewDesign": true,
+    "images": ["seed/images/ko-sg-011.jpg"],
+    "variants": [
+      { "sku": "KO-SG-011-WHT-M", "color": "White / Dark Black", "size": "53-18-140", "stockQty": 4 }
+    ]
+  },
+  {
+    "sku": "KO-SG-012",
+    "name": "Vintage Bottle-Green Round Sunglasses",
+    "category": "sunglasses",
+    "brand": "Local frames",
+    "frameType": "Round Metal",
+    "designModel": "KO-SUN-RN12",
+    "description": "Minimal slim dark metal round frame with classic bottle-green tinted lenses. Featherlight everyday feel with a clean retro silhouette.",
+    "basePricePaise": 69900,
+    "discountPaise": 10000,
+    "discountLabel": "Under ₹600",
+    "featured": false,
+    "isNewDesign": false,
+    "images": ["seed/images/ko-sg-012.jpg"],
+    "variants": [
+      { "sku": "KO-SG-012-GRN-S", "color": "Dark Metal / Green", "size": "50-20-140", "stockQty": 5 }
+    ]
+  },
+  {
+    "sku": "KO-FR-001",
+    "name": "Matte Black Full-Rim Square Optical Frame",
+    "category": "spectacle_frames",
+    "brand": "Local frames",
+    "frameType": "Full Rim Square",
+    "designModel": "KO-FRM-SQ01",
+    "description": "Clean everyday matte black full-rim square spectacle frame ready for single-vision, blue-cut, or progressive lenses. Visit Khatter Optical for computerized eye testing and lens fitting.",
+    "basePricePaise": 64900,
+    "discountPaise": 0,
+    "featured": true,
+    "isNewDesign": false,
+    "images": ["seed/images/ko-fr-001.jpg"],
+    "variants": [
+      { "sku": "KO-FR-001-BLK-M", "color": "Matte Black", "size": "52-18-140", "stockQty": 8 },
+      { "sku": "KO-FR-001-BLK-L", "color": "Matte Black", "size": "54-18-142", "stockQty": 4 }
+    ]
+  },
+  {
+    "sku": "KO-FR-002",
+    "name": "Crystal Clear Transparent Round-Square Frame",
+    "category": "spectacle_frames",
+    "brand": "Local frames",
+    "frameType": "Full Rim Acetate",
+    "designModel": "KO-FRM-CL02",
+    "description": "Modern translucent clear acetate optical frame with sleek silver hinges. Pairs effortlessly with workwear and casual looks while staying light on the bridge.",
+    "basePricePaise": 74900,
+    "discountPaise": 0,
+    "featured": true,
+    "isNewDesign": true,
+    "images": ["seed/images/ko-fr-002.jpg"],
+    "variants": [
+      { "sku": "KO-FR-002-CLR-M", "color": "Crystal Clear", "size": "51-19-140", "stockQty": 6 }
+    ]
+  },
+  {
+    "sku": "KO-FR-003",
+    "name": "Black & Gold Half-Rim Browline Optical Frame",
+    "category": "spectacle_frames",
+    "brand": "Local frames",
+    "frameType": "Half Rim Browline",
+    "designModel": "KO-FRM-BL03",
+    "description": "Executive browline spectacle frame pairing crisp matte black top rims with fine metal lower rims and adjustable nose pads. Built for sharp daily comfort and office wear.",
+    "basePricePaise": 185000,
+    "discountPaise": 15000,
+    "discountLabel": "Premium Pick",
+    "featured": true,
+    "isNewDesign": true,
+    "images": ["seed/images/ko-fr-003.jpg"],
+    "variants": [
+      { "sku": "KO-FR-003-BLK-M", "color": "Black / Metal", "size": "53-18-142", "stockQty": 3 }
+    ]
+  }
+]
